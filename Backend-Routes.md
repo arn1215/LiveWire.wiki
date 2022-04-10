@@ -1,9 +1,6 @@
 # Users
  * [GET] /users/:userId - to render a single user
- * [GET] /users/servers/:serverId - to render all users on that server
- * [PUT] /users/:userId - to update a single user
- * [DELETE] /users/:userId - to delete a single user
- * [POST] /users - to create a single user
+ * [GET] /users/ - to get all users
 
 # Servers
  * [GET] /servers/:serverId - to render a single server
