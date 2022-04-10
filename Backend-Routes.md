@@ -17,7 +17,7 @@
 
 # Channels
  * [GET] /channels/:channelId - to render a specific channel
- * [GET] /channels/servers/:serverId - to get all the channels for a specific server
+ * [GET] /channels/byServer/:serverId - to get all the channels for a specific server
  * [POST] /channels - create a channel 
  * [PUT] /channels/:channelId - updating a channel
  * [DELETE] /channels/:channelId - deleting a channel
@@ -26,4 +26,4 @@
 * [GET] /messages/channels/:channelId - to render all messages under channel
 * [POST] /messages - to add message
 * [PUT] /messages/:messageId - to update user's message
-* [DELETE] /messages/:messageId - to delete user's message
+* [DELETE] /messages/delete/:messageId - to delete user's message
