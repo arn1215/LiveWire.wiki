@@ -20,7 +20,7 @@
  * [DELETE] /channels/:channelId - deleting a channel
 
 # Messages
-* [GET] /messages/channels/:channelId - to render all messages under channel
-* [POST] /messages - to add message
+* [GET] /messages/:channelId - to render all messages under channel
+* [POST] /messages/:channelId - to add message
 * [PUT] /messages/:messageId - to update user's message
 * [DELETE] /messages/delete/:messageId - to delete user's message
