@@ -7,9 +7,13 @@
 
 # Servers
  * [GET] /servers/:serverId - to render a single server
+ * [GET] /servers - to get all servers
+ * [GET] /servers/serverInvite/:serverInvite - to get the server by invite
+ * [GET] /servers/byUser/:userId - to get a user's servers
  * [PUT] /servers/:serverId - to update a server
  * [DELETE] /servers/:serverId - to delete a server
  * [POST] /servers - to create a server
+ * [POST] /servers/joinServer - to join a server based on invite
 
 # Channels
  * [GET] /channels/:channelId - to render a specific channel
