@@ -30,7 +30,7 @@
 
 - As a logged in user, I want to be able to edit channels.
 
-   * By clicking a "Update Channel" button, I will be able to enter information to alter a channel.
+   * By clicking an edit channel button, I will be able to enter information to alter a channel.
 
 - As a logged in user, I want to be able to view channels.
 
@@ -40,7 +40,7 @@
 
 - As a logged in user, I want to be able to delete channels.
 
-   * By clicking a "Delete Channel" button, I will be to delete a channel if I am the owner of the channel.
+   * By clicking a delete channel button, I will be to delete a channel if I am the owner of the channel.
 
 ## Chat
 
@@ -69,19 +69,19 @@
 ### Make(create) private DM channels between two users.
 
 - As a logged in user, I want to be able to create a private channel to message between myself and another user.
-  - While on `/channels`:
-    - I can create a private messaging channel by clicking the username and then be directed to `/channels/@me/:id`.
-        - So that I can start chatting with the user privately.
+
+    - I can create a private messaging channel by TBDDDDDD.
+
 
 ### Deleting and Editing DMs
 
 - As a logged in user, I want to be able to delete and edit my direct channel.
-  - While on `/channels/@me/:id`:
-    - I can edit/delete a DM channel.
+
+    * I can edit/delete a DM channel.
 
 ### Viewing DMs
 
 - As a logged in user, I want to be able to view my DMs.
-  - While on `/channels/@me`:
-    - I can see all the DM channels I am apart of.
+
+    * I can see all the DM channels I am apart of.
 
