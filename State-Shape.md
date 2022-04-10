@@ -5,4 +5,4 @@
    * messages: {}
    * users: {}
    * session: {}
-* }
+ }
