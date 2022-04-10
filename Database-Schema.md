@@ -1,1 +1,2 @@
-![LiveWire (2)](https://user-images.githubusercontent.com/93758028/160938420-52109dfc-4d3e-491e-829b-531f29b75c56.png)
+![LIVEWIRE-finaldbdiagram](https://user-images.githubusercontent.com/93758028/162632776-ade3ca77-25e4-45dc-939a-7f467b7fc3e7.png)
+
