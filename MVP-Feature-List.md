@@ -39,9 +39,3 @@
    * Users can create messages that live display in the chat flow.
    * Users can edit messages in the chat that will live display the updated content.
    * Users can delete messages in the chat that will no longer display in the chat flow.
-
-
-# 7. Replies
-   *TBD
-   *TBD
-   *TBD
