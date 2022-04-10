@@ -24,6 +24,7 @@
    * Users can remove a conversation from the direct messages list.
 
 
+---------------------------------------------------------------------------------------------------------------------------
 
 ### Features still under development:
 
