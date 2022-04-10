@@ -1,13 +1,19 @@
 # Front End Routes
 
-## Home/Splash Page
+## Landing Page
 * "/" 
 
-## Server Page
-* "/server/:serverId"
+## Login form
+* "/login"
 
-## Channel Page
-* "/channel/:channelId"
+## Signup form
+* "/register"
 
-## Direct Messages
-* "/channel/@me/:channelId"
+## User home page
+* "/@me/:serverId"
+
+## Specific server
+* "/servers/:serverId"
+
+## Error handling
+* "*" 
