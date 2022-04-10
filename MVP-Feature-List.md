@@ -26,7 +26,7 @@
 
 ---------------------------------------------------------------------------------------------------------------------------
 
-### Features still under development:
+# Features still under development:
 
 # 5. Friendships
    * Users can create a friendship between themselves and others.
