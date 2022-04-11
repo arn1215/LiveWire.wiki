@@ -11,5 +11,5 @@ Live Wire is a community communication application where users can discuss every
 ![image](https://user-images.githubusercontent.com/93758028/162634624-6c507672-d301-41ba-9f9a-8603a7eb776e.png)
 
 # How To Use App
-Check the read me in the file structure for instructions on how to launch the app or visit livewire-app-2022.herokuapp.com!
+Check the read me in the file structure for instructions on how to launch the app or visit www.livewire-app-2022.herokuapp.com!
 
